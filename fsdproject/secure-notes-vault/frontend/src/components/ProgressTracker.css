@@ -1,0 +1,92 @@
+.progress-tracker-container {
+  background: var(--bg-secondary, white);
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  margin-bottom: 1.5rem;
+  color: var(--text-primary, #333);
+}
+
+.progress-tracker-container h3 {
+  margin: 0 0 1.5rem 0;
+  color: var(--text-primary, #333);
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.stat-card {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border-radius: 12px;
+  padding: 1rem;
+  text-align: center;
+  color: white;
+  box-shadow: 0 2px 8px rgba(102, 126, 234, 0.3);
+}
+
+.stat-icon {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+}
+
+.stat-value {
+  font-size: 1.5rem;
+  font-weight: bold;
+  margin-bottom: 0.25rem;
+}
+
+.stat-label {
+  font-size: 0.85rem;
+  opacity: 0.9;
+}
+
+.week-stats {
+  margin-bottom: 1.5rem;
+}
+
+.week-stats h4 {
+  margin: 0 0 1rem 0;
+  color: var(--text-primary, #333);
+}
+
+.week-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;
+}
+
+.week-stat {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.75rem;
+  background: #f8f9fa;
+  border-radius: 8px;
+}
+
+.week-stat-label {
+  color: var(--text-secondary, #666);
+  font-size: 0.9rem;
+}
+
+.week-stat-value {
+  font-weight: bold;
+  color: var(--text-primary, #333);
+}
+
+.charts-section {
+  margin-top: 2rem;
+}
+
+.chart-container {
+  margin-bottom: 2rem;
+}
+
+.chart-container h4 {
+  margin: 0 0 1rem 0;
+  color: var(--text-primary, #333);
+}
+
